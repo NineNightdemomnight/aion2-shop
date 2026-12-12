@@ -1,0 +1,106 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #0b1020;
+  --surface: #111831;
+  --surface2: #172040;
+  --surface3: #1f2a52;
+  --border: #2a3563;
+  --border-soft: #1c2547;
+  --text: #e8ebf6;
+  --text-dim: #a3adcc;
+  --text-faint: #6b7699;
+  --gold: #e0b458;
+  --gold-hi: #f2cf7e;
+  --gold-lo: #b98d35;
+  --cyan: #4cc3e8;
+  --cyan-dim: #2a8fad;
+  --ok: #4cc38a;
+  --warn: #e8a33d;
+  --error: #ef5f6b;
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface2: var(--surface2);
+  --color-surface3: var(--surface3);
+  --color-border: var(--border);
+  --color-border-soft: var(--border-soft);
+  --color-text: var(--text);
+  --color-text-dim: var(--text-dim);
+  --color-text-faint: var(--text-faint);
+  --color-gold: var(--gold);
+  --color-gold-hi: var(--gold-hi);
+  --color-gold-lo: var(--gold-lo);
+  --color-cyan: var(--cyan);
+  --color-cyan-dim: var(--cyan-dim);
+  --color-ok: var(--ok);
+  --color-warn: var(--warn);
+  --color-error: var(--error);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-sans), system-ui, sans-serif;
+  min-height: 100vh;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--surface);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--cyan-dim);
+}
+
+/* Glow effects */
+.glow-cyan {
+  box-shadow: 0 0 20px rgba(76, 195, 232, 0.25);
+}
+.glow-gold {
+  box-shadow: 0 0 20px rgba(224, 180, 88, 0.3);
+}
+
+/* Gradient text */
+.text-gradient {
+  background: linear-gradient(135deg, #f2cf7e 0%, #e0b458 40%, #4cc3e8 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Card hover */
+.card-hover {
+  transition: all 0.3s ease;
+}
+.card-hover:hover {
+  transform: translateY(-4px);
+  border-color: var(--cyan);
+  box-shadow: 0 8px 30px rgba(76, 195, 232, 0.15);
+}
+
+/* Wing-like decorative line */
+.wing-line {
+  background: linear-gradient(90deg, transparent, var(--cyan), transparent);
+  height: 1px;
+}
